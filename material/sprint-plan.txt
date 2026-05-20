@@ -1,0 +1,86 @@
+Como Scrum Master del equipo, he estructurado nuestro Backlog de Producto en un Plan de Sprints de alto nivel de 6 Sprints (2 semanas por ciclo) para construir el MVP funcional de The Alchemist y el motor runtime Metaphisics.
+He diseñado este flujo garantizando dependencias lógicas estrictas para que el andamiaje del sistema no sufra bloqueos de integración (especialmente en la capa de persistencia y ordenamiento de migración/seeders locales). Además, adoptamos oficialmente tu metodología de orquestación mediante SKILL.md para evitar dependencias estáticas de scripts.
+Aquí tienes el plano de ruta ágil para nuestra mina de oro:
+Cronograma General de Sprints (Frontera Rampa V1.0)
+
+Sprint,Enfoque Principal,Componente Core,Objetivo Técnico
+Sprint 1,Cimiento del Sistema y Telemetría,The Alchemist (Base),Mapear topología de silicio y andamiaje agnóstico (SKILL.md).
+Sprint 2,Poda y Refactorización Estructural,The Alchemist (Grafo),Compresión de 8B a ≈3B parámetros y fusión de operadores.
+Sprint 3,Arquitectura de Memoria Física,Metaphisics (Runtime),Control estricto de SRAM vs LPDDR5X y Zero-Copy Operations.
+Sprint 4,Capa Neuro-Adaptativa,Metaphisics (Brain),Inyección de Gating Amigdalino y Cuantización por Entropía.
+Sprint 5,Cronodinámica de la Máquina,Metaphisics (Clock),Sueño Especulativo en SRAM y Ralentización Perceptual.
+Sprint 6,Red de Resonancia Epigenética,Malla P2P Local,Intercambio horizontal de Plásmidos Semánticos y Cierre MVP.
+
+Desglose Táctico de Sprints
+Sprint 1: Cimiento del Sistema y Telemetría de Silicio
+Objetivo del Sprint: Establecer el entorno de compilación agnóstico e implementar el bucle de descubrimiento de hardware nativo.
+
+Historias de Usuario Críticas (Backlog):
+
+Como Compilador, necesito ejecutar micro-kernels semilla para inferir el ancho de banda y la latencia real de las cachés L1/L2/L3 de cualquier chip host.
+
+Como Arquitecto, necesito definir el archivo SKILL.md maestro con el pseudo-código base para inicializar dinámicamente el entorno en sistemas POSIX/Darwin sin scripts estáticos.
+
+Bloque de Dependencia (Base de Datos Local): Diseño de la base de datos de telemetría local de Metaphisics. Las migraciones y seeders de hardware deben ejecutarse en un orden estrictamente jerárquico: Plataforma -> Arquitectura de Chip -> Bloques de Memoria -> Registros Históricos de Estrés. Esto asegura que los seeders de perfiles de hardware conocidos no fallen debido a llaves foráneas no existentes.
+
+Definition of Done (DoD): El agente genera el entorno local a partir de SKILL.md y devuelve un reporte en JSON con el mapa exacto de disipación térmica pasiva del procesador objetivo.
+
+Sprint 2: Poda Semántica y Fusión de Operadores
+Objetivo del Sprint: Desarrollar el motor estático de The Alchemist capaz de especializar y empaquetar grafos matemáticos redundantes.
+
+Historias de Usuario Críticas (Backlog):
+
+Como Desarrollador B2B, necesito pasar un dataset muestra al compilador para eliminar las neuronas inactivas del modelo base abierto.
+
+Como Compilador, necesito fusionar las proyecciones lineales Query, Key y Value en un único tensor continuo de memoria (fused_proj).
+
+DoD: Un modelo Llama-3 de código abierto reducido estructuralmente en un 50% de tamaño funcional, manteniendo la precisión matemática intacta dentro del dominio de negocio inyectado.
+
+Sprint 3: Metaphisics Runtime y Estratificación Física
+Objetivo del Sprint: Inicializar el micro-motor runtime Metaphisics para interceptar el bucle de inferencia local y gobernar los accesos físicos a memoria.
+
+Historias de Usuario Críticas (Backlog):
+
+Como Runtime Engine, necesito bloquear el bus de la memoria RAM externa (LPDDR5X) cuando el delta de activación de los tensores sea inferior al umbral de sorpresa semántica.
+
+Como Sistema Operativo Local, necesito confinar los mapas de atención temporal en buffers herméticos dentro de la memoria SRAM on-chip.
+
+DoD: Cero llamadas de copia de memoria .contiguous() en el bucle crítico; el runtime ejecuta la atención matemática manipulando únicamente punteros de dirección física dentro de la SRAM.
+
+Sprint 4: Modulación Neuro-Adaptativa bajo Estrés
+Objetivo del Sprint: Implementar los mecanismos bio-inspirados de supervivencia para proteger la estabilidad térmica y energética del dispositivo.
+
+Historias de Usuario Críticas (Backlog):
+
+Como Dispositivo Móvil, necesito ejecutar un cortocircuito matemático (Layer Dropping) para apagar las capas abstractas superiores si el chip excede los 42°C.
+
+Como Motor de Inferencia, necesito calcular la entropía de Shannon en los registros vectoriales para conmutar la precisión de cálculo (INT2 a INT8) token a token en tiempo de ejecución.
+
+DoD: Ejecución exitosa de una inferencia extendida bajo simulación de estrangulamiento térmico (thermal throttling) donde el runtime degrada elegantemente el grafo sin congelar la app.
+
+Sprint 5: Desacoplamiento Cronodinámico
+Objetivo del Sprint: Implementar la dilatación del tiempo subjetivo de la máquina mediante sub-estados de simulación anidados.
+
+Historias de Usuario Críticas (Backlog):
+
+Como Lector Humano, necesito recibir tokens a una velocidad constante en pantalla mientras la NPU "sueña" y procesa en secreto ráfagas de árboles predictivos futuros a un ritmo 10 veces mayor en SRAM.
+
+Como Runtime, necesito ralentizar artificialmente la salida de texto ordinario cuando se detecten cuellos de botella de razonamiento lógico, para ganar ciclos de reloj físicos internos.
+
+DoD: Validación en el sandbox de que el motor procesa internamente ramas alternativas de conversación en la caché local mientras la interfaz exterior mantiene una tasa de refresco uniforme para el usuario.
+
+Sprint 6: Red de Resonancia Epigenética (Malla Local)
+Objetivo del Sprint: Habilitar la sincronización simbiótica horizontal de dispositivos locales sin conexiones centralizadas en la nube.
+
+Historias de Usuario Críticas (Backlog):
+
+Como Dispositivo en Reposo, necesito ejecutar el "Sueño Glinfático" nocturno para limpiar y destilar mis adaptaciones diarias en un micro-paquete diferencial (Plásmido Semántico).
+
+Como Usuario del Ecosistema, necesito que mi teléfono y mi laptop compartan de forma segura estos plásmidos vía protocolos P2P locales (BLE/Wi-Fi Direct) para unificar la experiencia del modelo sin alterar sus pesos base de fábrica.
+
+DoD: Demostración en vivo de dos dispositivos independientes que, tras un ciclo de reposo síncrono, asimilan recíprocamente el contexto semántico del otro en menos de 5 segundos de conexión local directa.
+
+Mención Scrum Master para el Próximo Daily Standup: 
+La arquitectura lógica del Backlog está blindada.
+ Al delegar la inicialización a un flujo dinámico basado en SKILL.md y asegurar el orden estricto de generación de datos y tablas desde el Sprint 1, mitigamos por completo los riesgos de fallos en cascada comunes de las arquitecturas tradicionales. 
+ 
